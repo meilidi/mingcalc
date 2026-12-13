@@ -1,0 +1,10 @@
+#!name=小明计算器 VIP
+#!desc=解锁小明计算器会员（改 VipEnd 到期时间为 2099 年）
+#!author=Lai
+#!category=解锁
+
+[Script]
+小明计算器VIP = type=http-response,pattern=^http://jsq\.mingcalc\.cn/XMGetVipItem\.ashx,requires-body=1,script-path=https://raw.githubusercontent.com/meilidi/mingcalc/refs/heads/main/mingcalc-vip.js
+
+[MITM]
+hostname = %APPEND% jsq.mingcalc.cn
