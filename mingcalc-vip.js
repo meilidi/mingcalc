@@ -5,7 +5,7 @@ let body = $response.body;
 try {
   let obj = JSON.parse(body);
   if (obj && obj.result) {
-    obj.result.VipEnd = "2099-12-31";
+    obj.result.VipEnd = "2099-12-31 23:59:59";
     obj.result.VipEndDes = "永久会员";
     if (!obj.result.Token) obj.result.Token = "vip";
     body = JSON.stringify(obj);
